@@ -1,0 +1,40 @@
+Topic: Array 
+--- 
+
+-- DSA
+
+1. First Duplicate Occurrence of number: 
+2. Remove a value from a array [hint:finter,indexOf+clice,reduce, for loop]
+3. Find largest and second largest value in a array?
+4. How to find a missing number in an array: 
+5. Find the number of occurrence of a given number in array
+6 find the last occurrence of number.
+7. count the greater number strictly in array which are greater the x:
+8. Find array is sorted or note.
+*9. Find the total number of pairs in a Array whose sum is equal to th gin value x (leetcode first problem)
+*10. Count the number of triplet whose sum is equal to the given value x:
+11. Find the unique number in a given Array where all the elements are being repeated twice with one value being unique...
+12. Given an array 'a' consisting of integers . return the first value that is repeating in the arr. If value is being repeated return -1;
+13. Insert a value in a particulater index. . .. . . . .. ... 
+14 Given 2 Integers a and b swap the 2 given values using teamparery variables:
+15: Given 2 integers a and b Swap the 2 given values using sum and difference method
+16 : Swap array element then ans is revers array: 
+16.   Revers an array: 
+1z7 Rotate the given array a by k steps where k is non negative:
+18: Give Q queries change if the given number is present in the array or not!--- create frequency array
+
+
+Tow pointer Approach
+
+
+19 Sort an Array consisting of only Os and 1s;
+20: Given an array of integers a move all the even integers at the beginning of the array followed by all the odd integers The relative order of odd or even integers does not matter Return any array that satisfies the condition 
+21 :: Given an integer array a sorted in non-decreasing order return an array of the squares of each number sorted in non-decreasing order: 
+
+
+prefix/Running sum  sum Approach: 
+
+
+22 Given an integer array 'a' return tha prefix sum /running sum in the same array without creating n new array:
+23 Given an array of integers of size n Answer q queries where you need to print the sum of given value in a given range of indices from l to r . The value of l and r in queries follow 1base indexing:
+
