@@ -1,0 +1,28 @@
+class--> class is a blue print for object
+object --> specific instance of a class, Represents entities with unique values, Encapsulates state and behavior in a single unit
+
+object literals -- normal orject
+suitalble for a hoc object, storing individual customer order,unique details for specific instances quick creation of one off object 
+
+
+Function constructor:
+Ideal for creating multiple instances with shred properties and methods, create instances of object like "Car" , managing and modeling multiple similar object,privides an structer and organized approach, especiall usefuul for object oriented programming in js
+userd to create and initialize objects
+named with capital letter
+function Car(make,model){
+    this.make = make
+    this.model = model
+}
+
+const car1 = new Car("Toyota","Camary")
+
+
+=-----
+javascript notation, . or []
+const person = {
+    firstName:"Mohit",
+    lastName:"Rana",
+    id:"asdfasf"
+}
+console.log(person.firstName)
+console.log(person["firstName"])

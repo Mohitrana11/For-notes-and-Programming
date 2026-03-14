@@ -1,0 +1,351 @@
+Phase 0: JavaScript Fundamentals for DSA (3–4 Days)
+Before DSA, be strong in:
+
+Must Know
+Arrays & Objects deeply
+map(), filter(), reduce()
+Set and Map
+Spread operator
+Destructuring
+Time complexity of JS methods
+
+
+Important
+
+Shallow vs deep copy
+Reference vs value
+Iteration methods
+
+Phase 1: Arrays (2–3 Weeks)
+This is the most important topic.
+Concepts
+Traversal
+Two pointers
+Prefix sum
+Sliding window
+Hashing
+In-place operations
+
+Must-Do Problems
+
+Two Sum
+
+Rotate Array
+
+Move Zeroes
+
+Maximum Subarray (Kadane)
+
+Product Except Self
+
+Subarray Sum = K
+
+3Sum
+
+Merge Sorted Arrays
+
+Prefix sum range query
+
+Target: 40–50 problems
+
+Phase 2: Strings (1–2 Weeks)
+
+Very common in frontend interviews.
+
+Concepts
+Character frequency
+Two pointers
+
+Sliding window
+
+Palindrome
+
+Anagram logic
+
+Must-Do Problems
+
+Reverse string
+
+Valid palindrome
+
+Valid anagram
+
+Longest substring without repeating characters
+
+First unique character
+
+Group anagrams
+
+Target: 20–25 problems
+
+Phase 3: Hashing (Maps & Sets) (1 Week)
+
+Most optimization problems use hashing.
+
+Concepts
+
+Frequency map
+
+Object vs Map
+
+Set for uniqueness
+
+Must-Do Problems
+
+Two Sum (hash version)
+
+Longest consecutive sequence
+
+Majority element
+
+Find duplicates
+
+Intersection of arrays
+
+Target: 15–20 problems
+
+Phase 4: Sliding Window (1 Week)
+
+Asked frequently.
+
+Concepts
+
+Fixed window
+
+Variable window
+
+Must-Do Problems
+
+Maximum sum subarray of size K
+
+Longest substring without repeating characters
+
+Minimum window substring
+
+Subarray with sum K
+
+Target: 10–15 problems
+
+Phase 5: Recursion & Backtracking (2 Weeks)
+
+Tests logical thinking.
+
+Concepts
+
+Base case
+
+Recursive tree
+
+Backtracking
+
+Must-Do Problems
+
+Fibonacci
+
+Subsets
+
+Permutations
+
+Combination Sum
+
+Generate Parentheses
+
+Target: 15–20 problems
+
+Phase 6: Linked List (1–2 Weeks)
+
+Common in interviews.
+
+Concepts
+
+Traversal
+
+Reverse
+
+Fast & slow pointer
+
+Must-Do Problems
+
+Reverse linked list
+
+Detect cycle
+
+Middle of linked list
+
+Merge two lists
+
+Remove nth node from end
+
+Target: 12–15 problems
+
+Phase 7: Stack & Queue (1 Week)
+Concepts
+
+LIFO / FIFO
+
+Implementation using arrays
+
+Must-Do Problems
+
+Valid parentheses
+
+Min stack
+
+Next greater element
+
+Implement queue using stack
+
+Implement stack using queue
+
+Target: 10–12 problems
+
+Phase 8: Trees (2–3 Weeks) — High Priority
+
+Very important for full-stack interviews.
+
+Concepts
+
+Binary Tree
+
+DFS (Inorder, Preorder, Postorder)
+
+BFS (Level order)
+
+Height & depth
+
+Must-Do Problems
+
+Tree traversals
+
+Maximum depth
+
+Level order traversal
+
+Validate BST
+
+Diameter of tree
+
+Lowest common ancestor
+
+Target: 20–25 problems
+
+Phase 9: Graph Basics (Optional but Good) (1 Week)
+Concepts
+
+BFS / DFS
+
+Adjacency list
+
+Must-Do Problems
+
+Number of Islands
+
+Clone Graph
+
+Detect cycle
+
+Target: 8–10 problems
+
+Phase 10: Greedy + Basic Dynamic Programming (1–2 Weeks)
+
+Only important ones for MERN roles.
+
+Greedy
+
+Jump Game
+
+Activity selection
+
+Minimum coins
+
+DP Basics
+
+Climbing stairs
+
+House robber
+
+Fibonacci (DP)
+
+Coin change (basic)
+
+Complete Timeline
+Phase	Duration
+JS for DSA	3–4 days
+Arrays	2–3 weeks
+Strings + Hashing	2 weeks
+Sliding Window	1 week
+Recursion	2 weeks
+Linked List	1–2 weeks
+Stack/Queue	1 week
+Trees	2–3 weeks
+Graph + DP	2 weeks
+
+Total: ~12–14 weeks
+
+Daily Practice Plan
+
+Weekdays
+
+2 Easy
+
+1 Medium
+
+Weekend
+
+Revision
+
+Solve 5 mixed problems
+
+Review mistakes
+
+Most Important Topics for MERN Interviews (Priority Order)
+
+Arrays
+
+Strings
+
+Hashing
+
+Sliding Window
+
+Linked List
+
+Trees
+
+Recursion
+
+Stack/Queue
+
+Graphs and advanced DP are secondary unless targeting big tech.
+
+Final Target
+
+Solve 150–180 problems
+
+Be comfortable solving Medium problems
+
+Practice on:
+
+LeetCode
+
+GeeksforGeeks
+
+After This Roadmap
+
+Next skills to combine with DSA:
+
+System Design (Backend APIs)
+
+JavaScript performance optimization
+
+React performance (memo, lazy, etc.)
+
+Backend scaling concepts
+
+If you want to go deeper, I can give you:
+
+Top 100 DSA Questions for MERN (exact list)
+
+Array → String → Hashing pattern cheat sheet
+
+6-month job-ready MERN + DSA + System Design plan (recommended for yo

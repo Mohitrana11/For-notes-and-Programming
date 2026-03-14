@@ -38,3 +38,40 @@ prefix/Running sum  sum Approach:
 22 Given an integer array 'a' return tha prefix sum /running sum in the same array without creating n new array:
 23 Given an array of integers of size n Answer q queries where you need to print the sum of given value in a given range of indices from l to r . The value of l and r in queries follow 1base indexing:
 
+
+// -----[Hashing {map and set}]
+methods for hashmap [set,size,get,has,delete]
+hashset [add,get,size,has,delete]
+
+1. Conver an array to hashmap
+2. Two Sum
+3. Count frequency of elements
+4. Check if array contains duplicate
+5. Find first repeating element
+6. Find first non-repeating element
+7. Intersection of two arrays
+8. Union of two arrays
+9. Check if two arrays are equal
+10. Count distinct elements in array
+11. Find element that appears once
+
+11️⃣ Longest consecutive sequence
+12️⃣ Subarray with sum = k
+13️⃣ Count subarrays with sum = k
+14️⃣ Find all anagrams in string
+15️⃣ Group anagrams
+16️⃣ Top K frequent elements
+17️⃣ Find pair with difference k
+18️⃣ Longest substring without repeating characters
+19️⃣ Check if two strings are anagrams
+20️⃣ Longest subarray with equal 0 and 1
+21️⃣ Minimum window substring
+22️⃣ Subarray sum divisible by k
+23️⃣ Longest substring with k distinct characters
+24️⃣ Count number of nice subarrays
+25️⃣ Longest arithmetic subsequence
+26️⃣ Maximum number of balloons
+27️⃣ Find duplicate files in system
+28️⃣ Largest subarray with 0 sum
+29️⃣ Reorganize string
+30️⃣ Smallest subarray with all distinct elements

@@ -5,6 +5,15 @@ shift -- remove frist element
 slice
 let arr1 = [...arr.slice(0, idx), 12, ...arr.slice(idx)]; // insert into a index!
 arr.sort((a, b) => b - a);
+push()
+pop()
+concat()
+slice()
+indexOf()
+reverse()
+sort()
+length
+
 
 == K Times rotate an array!
 let n = 33;
@@ -12,3 +21,58 @@ let idx = n % arr.length;
 let arr1 = [...arr.slice(idx), ...arr.slice(0, idx)];
 console.log(arr1);
 ---
+
+-----
+forEach --> doesn't create a new array,iterates through array, applies the provided function to each element, useful for performing specific action
+Map--> creat a new array, applies the provided function to each element, transfroms data without modifying the original array!
+filter --> create a new array, contains elements that pass specific conditions,extract specific data,
+reduce --> reduce array to a single value, apply a funciton to each element , useful for aggregating data
+find -->return the first element that satisfies a specific condition,useful of searching specific data.
+
+-- 2d array!
+game boards and grids , store images, spread sheets and databases , mathematical problem, geographic data,
+
+
+// Strings: Represents text 
+
+length
+loweCase()
+upperCase()
+for searching
+includes() --> true| false
+indexOf() --> it will give you index of that string
+
+substring() --> substring in range
+slice() -- slice(7) 7 to end of string
+substr() -- substr(7,5) --> index 7 to 5 letter more
+replace()
+split()-- conver into array
+trim()-- remove and string
+
+Maths:
+const number = 3.6
+math.round(number) // Round to nearest integer: 4
+math.ceil(number) // Round up : 4
+Math.floor(number)// Round down : 3 
+Math.pow(base,exponent)
+Math.sqrt(base)
+Math.log(base)
+Math.random()
+
+
+
+Date Object:
+const current = new Date()
+const secificDate = new Date(2023,0,12)
+const fromMilliseconds = new Date(3454533)
+
+const date = new Date()
+date.toLocalDateString()
+date.toLocalTimeString()
+
+
+
+
+
+
+

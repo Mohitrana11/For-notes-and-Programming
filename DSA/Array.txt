@@ -1,0 +1,71 @@
+
+-----------------------------------------------------------
+First brute force
+Then optimize
+Write time complexity
+-----------------------------------------------------------
+
+DSA Questions:
+Easy (Basics – Logic + Traversal)
+
+1. First duplicate occurrence
+2. Remove a value from array
+3. Find largest and second largest
+4. Missing number in array
+5. Count occurrence of a number
+6. Last occurrence of a number
+7. Count numbers greater than X
+8. Check if array is sorted
+9. Find unique element (others repeated twice)
+10. First repeating element
+11. Insert value at index
+12. Swap two numbers (temp)
+13. Swap using sum/difference
+14. Reverse array
+15. Frequency array (presence queries)
+
+Medium (Patterns Start Here)| Optimization (O(n))
+
+1. Pair sum = X (Two Sum concept)
+2. Rotate array by K
+3. Sort array of 0s and 1s
+4. Move evens first, odds later
+5. Sorted squares of sorted array
+6. Prefix sum (in-place)
+7. Range sum queries
+
+
+Hard (Interview Level)
+
+1. Triplets with sum = X (3Sum concept)
+2. Maximum subarray sum (Kadane’s Algorithm)
+3. Product of array except self
+4. Longest consecutive sequence
+5. Subarray with given sum
+6. Maximum profit (Buy & Sell Stock)
+
+
+
+===============================================================
+---------------------Theory Questions---------------------------
+===============================================================
+
+
+1. What is an array?
+2. Static vs Dynamic array
+3. Time complexity of:
+    -Access
+    -Insert
+    -Delete
+4. How arrays are stored in memory?
+5. Difference between array and linked list
+6. What is prefix sum?
+7. What is two pointer technique?
+8. When to use hashing with arrays?
+9. What is Kadane’s algorithm?
+10. What is sliding window?
+11. Difference between map, filter, reduce in JS
+12. Shallow copy vs deep copy in arrays
+13. How to remove duplicates from array?
+14. How to rotate array efficiently?
+15. How to find frequency efficiently?

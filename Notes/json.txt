@@ -1,0 +1,3 @@
+json : javascript object notation.
+json.parse(obj) -- convert text in javascript object
+json.stringify(obj) convert into object into string.
